@@ -1,9 +1,9 @@
-# Auto Deco — Geode mod for Geometry Dash
+# Auto Deco — Geode mod for Geometry Dash PORT TO 2.2091 DESC
 
 One-click layout decoration for the level editor, with presets such as
-**Slaughterhouse** and **Acheron**.
+**Slaughterhouse** and **Acheron DONT WORK BUT IT LOADS ILL DISCONTINUE THIS OR ILL FIX IT**.
 
-Targets **Geode v5.x** and **Geometry Dash 2.2081** (Windows, macOS, Android, iOS).
+Targets **Geode v6.x** and **Geometry Dash 2.2091** (Windows, macOS, Android, iOS).
 
 > **Read this first — build status.**
 > I wrote this against the Geode v5 docs and the community object-ID list, but I
